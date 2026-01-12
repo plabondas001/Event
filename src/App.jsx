@@ -1,5 +1,6 @@
 import "./App.css";
 import Counter from "./component/Counter";
+import Player from "./component/Player";
 
 function App() {
   // function clickBtn (){
@@ -19,6 +20,7 @@ function App() {
         Click Me
       </button>
      <Counter></Counter>
+     <Player></Player>
     </>
   );
 }
